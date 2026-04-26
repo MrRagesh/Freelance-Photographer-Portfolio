@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Kumar — Freelance Photographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-name">Arjun <span>Kumar</span></div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- TOAST -->
+<div id="toast">Message sent! I'll get back to you soon.</div>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/1234567890" target="_blank" id="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 2a13.9 13.9 0 0 0-11.8 21.2l-2.1 6.3 6.6-2.1A13.8 13.8 0 0 0 16 30a14 14 0 0 0 14-14A14 14 0 0 0 16 2zm0 25.6a11.6 11.6 0 0 1-6-1.7l-.4-.3-4.5 1.4 1.5-4.4-.3-.5a11.6 11.6 0 1 1 9.7 5.5z"/><path d="M21.5 18.5c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.3c-.2-.3 0-.4.1-.6.1-.1.3-.3.5-.5.2-.2.2-.3.3-.5a.5.5 0 0 0 0-.5c-.1-.2-.7-1.8-.9-2.5-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1 1-1 2.6c0 1.6 1.1 3.2 1.2 3.4.2.3 2.3 3.6 5.6 5 .8.3 1.4.5 1.9.7a4.6 4.6 0 0 0 2.1.2c.6-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.2-.1-.5-.2-.8-.3z"/></svg>
+</a>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" onclick="closeMobileMenu()">Home</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Arjun<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow">Freelance Photographer</div>
+      <h1 class="hero-name">Arjun<br><span class="highlight">Kumar</span></h1>
+      <p class="hero-tagline">"Capturing Moments, Creating Stories"</p>
+      <p class="hero-desc">Award-winning visual storyteller based in Mumbai, India. With over 8 years of experience, I transform fleeting moments into timeless narratives through the lens — from intimate portraits to grand events.</p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn-primary"><span>View Portfolio</span></a>
+        <a href="#contact" class="btn-outline">Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-decor-line"></div>
+      <div class="hero-img-frame tilt-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80" alt="Arjun Kumar - Freelance Photographer">
+        <div class="hero-img-overlay"></div>
+        <div class="hero-img-badge">
+          <div class="badge-num">8+</div>
+          <div class="badge-txt">Years of<br>Experience</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-txt">Scroll</div>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<div id="about">
+  <div class="about-inner">
+    <div class="about-img-col reveal-left">
+      <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=600&auto=format&fit=crop&q=80" alt="Arjun in action" class="about-img-main">
+      <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400&auto=format&fit=crop&q=80" alt="Camera setup" class="about-img-secondary">
+      <div class="about-exp-badge">
+        <div class="num">500+</div>
+        <div class="lbl">Projects<br>Completed</div>
+      </div>
+    </div>
+    <div class="about-text-col reveal-right">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">The Story Behind<br>the <em>Lens</em></h2>
+      <p class="about-bio">I'm Arjun Kumar, a freelance photographer born and raised in Mumbai, where the contrast of chaos and beauty first inspired me to pick up a camera. I studied Visual Arts at Symbiosis Institute of Design (2012–2016) and honed my craft working with top studios across India.</p>
+      <p class="about-bio">My work spans across weddings, editorial shoots, portraits, and cultural events — always with an eye for the extraordinary hidden in the ordinary.</p>
+      <div class="about-philosophy">
+        "Photography is the art of frozen time — the ability to make the impossible possible, to tell entire lifetimes in a single frame."
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><div class="stat-num">8+</div><div class="stat-lbl">Years Exp.</div></div>
+        <div class="stat-card"><div class="stat-num">500+</div><div class="stat-lbl">Projects</div></div>
+        <div class="stat-card"><div class="stat-num">50+</div><div class="stat-lbl">Awards</div></div>
+      </div>
+      <div class="about-timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2023 – Present</div>
+            <div class="timeline-title">Freelance Photographer</div>
+            <div class="timeline-sub">Independent Studio, Mumbai</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2019 – 2023</div>
+            <div class="timeline-title">Senior Photographer</div>
+            <div class="timeline-sub">Vogue India & Brand Collaborations</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2016 – 2019</div>
+            <div class="timeline-title">Junior Photographer</div>
+            <div class="timeline-sub">The Hindu Newspaper & Events</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-label reveal">Portfolio</div>
+  <h2 class="section-title reveal">Visual <em>Stories</em></h2>
+  <div class="section-divider"></div>
+  <div class="filter-tabs reveal">
+    <button class="filter-tab active" data-filter="all">All Work</button>
+    <button class="filter-tab" data-filter="portrait">Portraits</button>
+    <button class="filter-tab" data-filter="event">Events</button>
+    <button class="filter-tab" data-filter="nature">Nature</button>
+    <button class="filter-tab" data-filter="fashion">Fashion</button>
+  </div>
+  <div class="masonry-grid" id="masonryGrid">
+    <div class="masonry-item" data-cat="portrait">
+      <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&auto=format&fit=crop&q=80" alt="Portrait">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Portrait</div>
+        <div class="overlay-title">Golden Hour Gaze</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="event">
+      <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&auto=format&fit=crop&q=80" alt="Event">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Event</div>
+        <div class="overlay-title">Electric Nights</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="nature">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&auto=format&fit=crop&q=80" alt="Nature">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Nature</div>
+        <div class="overlay-title">Silent Peaks</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="fashion">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&auto=format&fit=crop&q=80" alt="Fashion">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Fashion</div>
+        <div class="overlay-title">Runway Dreams</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="portrait">
+      <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?w=600&auto=format&fit=crop&q=80" alt="Portrait 2">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Portrait</div>
+        <div class="overlay-title">Urban Soul</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="event">
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&auto=format&fit=crop&q=80" alt="Event 2">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Event</div>
+        <div class="overlay-title">Celebration of Life</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="nature">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600&auto=format&fit=crop&q=80" alt="Nature 2">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Nature</div>
+        <div class="overlay-title">Forest Whispers</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="fashion">
+      <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&auto=format&fit=crop&q=80" alt="Fashion 2">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Fashion</div>
+        <div class="overlay-title">Avant Garde</div>
+      </div>
+    </div>
+    <div class="masonry-item" data-cat="portrait">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=80" alt="Portrait 3">
+      <div class="masonry-overlay">
+        <div class="overlay-icon">&#10064;</div>
+        <div class="overlay-cat">Portrait</div>
+        <div class="overlay-title">The Story Within</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lb-close" onclick="closeLightbox()">&#10005;</button>
+  <button id="lb-prev" onclick="prevLb()">&#8592;</button>
+  <img id="lb-img" src="" alt="">
+  <button id="lb-next" onclick="nextLb()">&#8594;</button>
+  <div id="lb-caption"></div>
+</div>
+
+<!-- SERVICES -->
+<div id="services">
+  <div class="services-inner">
+    <div class="section-label reveal">Services</div>
+    <h2 class="section-title reveal">What I <em>Offer</em></h2>
+    <div class="section-divider"></div>
+    <div class="services-grid">
+      <div class="service-card tilt-card reveal">
+        <span class="service-icon">📸</span>
+        <div class="service-name">Portrait Photography</div>
+        <div class="service-desc">Intimate, emotionally charged portraits that reveal the authentic essence of each individual. Studio or location-based sessions tailored to you.</div>
+        <div class="service-price">Starting at ₹8,000/session</div>
+        <a href="#contact" class="service-cta">Book a Session</a>
+      </div>
+      <div class="service-card tilt-card reveal" style="transition-delay:0.1s">
+        <span class="service-icon">💍</span>
+        <div class="service-name">Wedding Shoots</div>
+        <div class="service-desc">Comprehensive wedding coverage from pre-wedding shoots to reception. Every emotion, every tear, every laugh — preserved forever.</div>
+        <div class="service-price">Starting at ₹45,000/event</div>
+        <a href="#contact" class="service-cta">Book a Session</a>
+      </div>
+      <div class="service-card tilt-card reveal" style="transition-delay:0.2s">
+        <span class="service-icon">🎉</span>
+        <div class="service-name">Event Photography</div>
+        <div class="service-desc">Corporate events, product launches, concerts, and cultural celebrations. Dynamic coverage that captures the energy of every moment.</div>
+        <div class="service-price">Starting at ₹15,000/event</div>
+        <a href="#contact" class="service-cta">Book a Session</a>
+      </div>
+      <div class="service-card tilt-card reveal" style="transition-delay:0.3s">
+        <span class="service-icon">📦</span>
+        <div class="service-name">Product Photography</div>
+        <div class="service-desc">High-end commercial product shots designed for e-commerce, catalogs, and brand campaigns that make your products irresistible.</div>
+        <div class="service-price">Starting at ₹12,000/day</div>
+        <a href="#contact" class="service-cta">Book a Session</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label reveal">Projects</div>
+  <h2 class="section-title reveal">Featured <em>Work</em></h2>
+  <div class="section-divider"></div>
+  <div class="projects-scroll">
+    <div class="project-card reveal">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&auto=format&fit=crop&q=80" alt="Project 1" class="project-img">
+      <div class="project-info">
+        <div class="project-num">01</div>
+        <div class="project-title">A Royal Rajasthan Wedding</div>
+        <div class="project-desc">A 3-day destination wedding at the Umaid Bhawan Palace, Jodhpur. 2,000+ curated images capturing the grandeur of royalty and love.</div>
+        <div class="project-tags">
+          <span class="project-tag">Wedding</span>
+          <span class="project-tag">Destination</span>
+          <span class="project-tag">Luxury</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.1s">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80" alt="Project 2" class="project-img">
+      <div class="project-info">
+        <div class="project-num">02</div>
+        <div class="project-title">Vogue India — SS24 Campaign</div>
+        <div class="project-desc">Editorial fashion campaign for Vogue India's Spring/Summer 2024 issue featuring emerging Indian designers and international models.</div>
+        <div class="project-tags">
+          <span class="project-tag">Editorial</span>
+          <span class="project-tag">Fashion</span>
+          <span class="project-tag">Campaign</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.2s">
+      <img src="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=600&auto=format&fit=crop&q=80" alt="Project 3" class="project-img">
+      <div class="project-info">
+        <div class="project-num">03</div>
+        <div class="project-title">Himalayan Souls — Documentary</div>
+        <div class="project-desc">A 40-day solo photo documentary across Spiti Valley and Ladakh, published by National Geographic India. 150+ photos selected from 12,000+ shots.</div>
+        <div class="project-tags">
+          <span class="project-tag">Documentary</span>
+          <span class="project-tag">Nature</span>
+          <span class="project-tag">NatGeo</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.3s">
+      <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&auto=format&fit=crop&q=80" alt="Project 4" class="project-img">
+      <div class="project-info">
+        <div class="project-num">04</div>
+        <div class="project-title">TEDxMumbai — 2023</div>
+        <div class="project-desc">Official photographer for TEDxMumbai 2023. Captured 18 speakers, 800+ attendees, and the energy of ideas worth spreading across a full day event.</div>
+        <div class="project-tags">
+          <span class="project-tag">Event</span>
+          <span class="project-tag">Corporate</span>
+          <span class="project-tag">TEDx</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.4s">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&auto=format&fit=crop&q=80" alt="Project 5" class="project-img">
+      <div class="project-info">
+        <div class="project-num">05</div>
+        <div class="project-title">Zara India — Product Campaign</div>
+        <div class="project-desc">Commercial product photography for Zara India's winter collection launch. High-volume studio shoot with 300+ product SKUs over 5 days.</div>
+        <div class="project-tags">
+          <span class="project-tag">Product</span>
+          <span class="project-tag">Commercial</span>
+          <span class="project-tag">Fashion</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal-left">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's Create<br>Something <em>Beautiful</em></h2>
+      <p style="color:rgba(245,242,236,0.55); line-height:1.8; margin-bottom:48px; font-size:0.95rem;">Have a project in mind? I'd love to hear about it. Let's talk and create something extraordinary together.</p>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-text">
+          <label>Location</label>
+          <p>Mumbai, Maharashtra, India — Available Worldwide</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📧</div>
+        <div class="contact-detail-text">
+          <label>Email</label>
+          <p>arjun@arjunkumar.photo</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📱</div>
+        <div class="contact-detail-text">
+          <label>Phone</label>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Instagram">📷</a>
+        <a href="#" class="social-link" title="LinkedIn">in</a>
+        <a href="#" class="social-link" title="Behance">Be</a>
+        <a href="#" class="social-link" title="500px">5k</a>
+      </div>
+    </div>
+    <div class="contact-form reveal-right">
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <input type="text" id="name" placeholder=" " required>
+          <label class="form-label" for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder=" " required>
+          <label class="form-label" for="email">Email Address</label>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" placeholder=" ">
+          <label class="form-label" for="subject">Project Type</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder=" " required></textarea>
+          <label class="form-label" for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn-send"><span>Send Message &#8594;</span></button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <div class="footer-logo">Arjun<span>.</span>Kumar</div>
+    <div class="footer-tagline">Capturing Moments, Creating Stories</div>
+  </div>
+  <div class="footer-links">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">
+    &copy; 2024 <span>Arjun Kumar</span>. All rights reserved.<br>
+    Made with passion & light.
+  </div>
+</footer>
+
+<script>
+  // ── LOADER ────────────────────────────────────────
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('loader').classList.add('hidden');
+    }, 2000);
+  });
+
+  // ── CURSOR ────────────────────────────────────────
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+  });
+  (function animRing() {
+    rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animRing);
+  })();
+  document.querySelectorAll('a,button,.masonry-item,.service-card,.project-card,.filter-tab').forEach(el => {
+    el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+    el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+  });
+
+  // ── NAVBAR SCROLL ─────────────────────────────────
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ── MOBILE MENU ───────────────────────────────────
+  function toggleMobileMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMobileMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+
+  // ── SCROLL REVEAL ─────────────────────────────────
+  const revealEls = document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => observer.observe(el));
+
+  // ── PORTFOLIO FILTER ──────────────────────────────
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', function() {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+      const filter = this.dataset.filter;
+      document.querySelectorAll('.masonry-item').forEach(item => {
+        const cat = item.dataset.cat;
+        if (filter === 'all' || cat === filter) {
+          item.style.display = '';
+          item.style.animation = 'fadeIn 0.5s ease forwards';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // ── LIGHTBOX ──────────────────────────────────────
+  let lbImages = [], lbIndex = 0;
+  document.querySelectorAll('.masonry-item').forEach((item, i) => {
+    lbImages.push({ src: item.querySelector('img').src, caption: item.querySelector('.overlay-title').textContent });
+    item.addEventListener('click', () => openLightbox(i));
+  });
+  function openLightbox(i) {
+    lbIndex = i;
+    const lb = document.getElementById('lightbox');
+    lb.classList.add('open');
+    document.getElementById('lb-img').src = lbImages[i].src;
+    document.getElementById('lb-caption').textContent = lbImages[i].caption;
+  }
+  function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+  function prevLb() {
+    lbIndex = (lbIndex - 1 + lbImages.length) % lbImages.length;
+    document.getElementById('lb-img').src = lbImages[lbIndex].src;
+    document.getElementById('lb-caption').textContent = lbImages[lbIndex].caption;
+  }
+  function nextLb() {
+    lbIndex = (lbIndex + 1) % lbImages.length;
+    document.getElementById('lb-img').src = lbImages[lbIndex].src;
+    document.getElementById('lb-caption').textContent = lbImages[lbIndex].caption;
+  }
+  document.getElementById('lightbox').addEventListener('click', e => { if (e.target === e.currentTarget) closeLightbox(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') prevLb();
+    if (e.key === 'ArrowRight') nextLb();
+  });
+
+  // ── 3D TILT ───────────────────────────────────────
+  document.querySelectorAll('.tilt-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(800px) rotateY(${x*12}deg) rotateX(${-y*12}deg) scale(1.02)`;
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+
+  // ── CONTACT FORM ──────────────────────────────────
+  function handleSubmit(e) {
+    e.preventDefault();
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    e.target.reset();
+    setTimeout(() => toast.classList.remove('show'), 3500);
+  }
+
+  // ── PARALLAX HERO ────────────────────────────────
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const heroGrid = document.querySelector('.hero-grid');
+    if (heroGrid) heroGrid.style.transform = `translateY(${scrolled * 0.3}px)`;
+  });
+</script>
+</body>
+</html>
